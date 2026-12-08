@@ -1,0 +1,13 @@
+# Local database credentials
+config.local.php
+.env
+
+# Machine-specific PHP CLI configuration
+php.ini
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
